@@ -300,3 +300,7 @@ footer{display:block;padding-bottom:32px}
 .dr{border-top:1px solid;border-color:color-mix(in srgb,currentColor 30%,transparent);margin-top:44px;padding-top:20px;display:grid;gap:4px;font-size:14px;line-height:1.5}
 .dr p{margin:0;opacity:.85;max-width:90ch}
 @media(max-width:760px){.rp{grid-template-columns:1fr;gap:28px}.rp a{padding:10px 0}.dr{margin-top:32px}}
+
+.faz h3 a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.16em}
+.ls{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:4px 22px}.ls a{display:inline-block;padding:8px 0}
+.gu .pr{grid-column:1/-1;max-width:70ch}
